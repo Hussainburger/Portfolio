@@ -3,14 +3,25 @@
 A dark, clean portfolio with a light halftone touch for **Hussain Rizaan**. Plain HTML/CSS/JS, no build step, works on phones and desktops.
 
 ```
-index.html   the page (text for hero, skills, about, contact)
-style.css    all styling; colours live at the top under :root
-script.js    animations, menu, clock, work viewer
-works.js     YOUR WORK LIST: edit this to swap in real projects
-images/      put your images here
+index.html          the page (text for hero, skills, about, contact)
+style.css           all styling; colours live at the top under :root
+script.js           animations, menu, work viewer, contact form, visit stats
+config.js           connects the site to your dashboard (see SETUP.md)
+works.js            backup work list, used only until the dashboard is connected
+admin/              the dashboard: hussainburger.github.io/Portfolio/admin/
+supabase/setup.sql  database setup for the dashboard (run once)
+images/             optional local images
 ```
 
-## Swapping in your real works
+## Managing the site from the dashboard
+
+Once you've followed **[SETUP.md](SETUP.md)** (one time, about 10 minutes), you manage everything at
+**https://hussainburger.github.io/Portfolio/admin/**: projects, images, contact messages, visitor stats,
+your About text, contact details, social links and SEO. No more uploading files to GitHub.
+
+Everything below is the old manual way. It still works while `config.js` is empty.
+
+## Swapping in your real works (without the dashboard)
 
 1. Drop your images into the `images/` folder (JPG/PNG/WebP, about 1600px wide is plenty; keep each under ~500 KB so the site loads fast on mobile data).
 2. Open `works.js`. Each project is one line:
