@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hussain Rizaan • Graphic Designer, 3D Artist & Marketer</title>
-  <meta name="description" content="Hussain Rizaan (Hussainburger), a graphic designer, 3D artist and marketer from Malé, Maldives.">
+  <meta name="description" content="Hussain Rizaan (Hussainburger), a graphic designer, 3D artist and marketer from the Maldives.">
   <meta name="theme-color" content="#07070b">
   <meta property="og:title" content="Hussain Rizaan • Portfolio">
   <meta property="og:description" content="Graphic designer, 3D artist & marketer from the Maldives.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070b'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%2300e5ff'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -36,7 +36,7 @@
     <a href="#skills"><i>02</i>Skills</a>
     <a href="#about"><i>03</i>About</a>
     <a href="#contact"><i>04</i>Contact</a>
-    <p class="menu__foot">hussainburgerr@gmail.com</p>
+    <p class="menu__foot" data-set="email-text">hussainburgerr@gmail.com</p>
   </div>
 
   <main>
@@ -45,17 +45,12 @@
       <div class="hero__bg" aria-hidden="true">
         <div class="orb orb--1"></div>
         <div class="orb orb--2"></div>
-        <div class="dots"></div>
       </div>
 
       <div class="hero__top mono">
         <div>
           <span>// Portfolio <em>2026</em></span>
           <span>Selected works</span>
-        </div>
-        <div class="right">
-          <span>Malé, Maldives</span>
-          <span><b class="live"></b><span id="clock">--:--</span> local</span>
         </div>
       </div>
 
@@ -66,7 +61,7 @@
 
       <div class="hero__bottom">
         <p class="hero__tag">Graphic Designer <em>/</em> 3D Artist <em>/</em> Marketer</p>
-        <p class="hero__intro reveal">
+        <p class="hero__intro reveal" id="heroIntro">
           <strong>Hi, I'm Rizaan.</strong> A freelance designer from the Maldives. I make visuals, renders and campaigns for brands, creators and anyone with a story worth telling.
         </p>
       </div>
@@ -118,15 +113,17 @@
       <h2 class="section__label">About</h2>
 
       <div class="about">
-        <div class="about__photo reveal">
+        <div class="about__photo reveal" id="aboutPhoto">
           <!-- SWAP: replace the line below with  <img src="images/me.jpg" alt="Hussain Rizaan">  -->
           <div class="about__ph mono">[ add your photo ]</div>
         </div>
 
         <div class="about__text">
           <h3 class="about__greet reveal">Hey, I'm <em>Rizaan.</em></h3>
+          <div id="aboutBody">
           <p class="reveal">I'm 21 and a <strong>3rd year marketing student</strong> from the Maldives, with 5 years of <strong>“unofficial”</strong> experience in design and 3D.</p>
           <p class="reveal">I love <strong>movies</strong> and <strong>storytelling</strong>. When I'm not designing, I'm doing a bit of photography and videography, or sketching now and then.</p>
+          </div>
 
           <div class="stats reveal">
             <div><b>05</b><span class="mono">Years “unofficial”</span></div>
@@ -136,7 +133,7 @@
 
           <div class="tools reveal">
             <p class="mono tools__label">Tools in rotation</p>
-            <ul>
+            <ul id="toolsList">
               <li>Photoshop</li><li>Illustrator</li><li>Blender</li>
               <li>After Effects</li><li>Premiere Pro</li><li>DaVinci Resolve</li>
             </ul>
@@ -150,22 +147,34 @@
       <h2 class="section__label">Contact</h2>
       <p class="contact__lead reveal">Enough of me though, <em>tell me about your vision!</em></p>
 
-      <a href="mailto:hussainburgerr@gmail.com" class="contact__email">hussainburgerr@gmail.com →</a>
+      <a href="mailto:hussainburgerr@gmail.com" class="contact__email" id="contactEmail">hussainburgerr@gmail.com →</a>
+
+      <form class="cform reveal" id="contactForm" novalidate>
+        <div class="cform__row">
+          <label><span class="mono">Name</span><input name="name" required maxlength="120" autocomplete="name"></label>
+          <label><span class="mono">Email</span><input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+        </div>
+        <label><span class="mono">Message</span><textarea name="message" required maxlength="5000" rows="5" placeholder="Tell me about your project"></textarea></label>
+        <label class="cform__hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+        <div class="cform__foot">
+          <p class="cform__status mono" id="formStatus" role="status"></p>
+          <button class="cform__send" type="submit">Send message →</button>
+        </div>
+      </form>
 
       <div class="contact__cols">
         <div>
           <h4 class="mono">// Phone</h4>
-          <a href="tel:+9609166103">+960 916 6103</a>
+          <a href="tel:+9609166103" id="contactPhone">+960 916 6103</a>
         </div>
-        <div>
+        <div id="socialLinks">
           <h4 class="mono">// Socials</h4>
           <a href="https://www.instagram.com/hussainburger" target="_blank" rel="noopener">Instagram</a>
           <a href="https://x.com/Hussainburger" target="_blank" rel="noopener">X</a>
         </div>
         <div>
           <h4 class="mono">// Location</h4>
-          <p>Malé, Maldives</p>
-          <p class="muted">Working worldwide</p>
+          <p>Working worldwide</p>
         </div>
       </div>
     </section>
@@ -185,11 +194,13 @@
         <p class="mono" id="vType"></p>
         <h3 id="vTitle"></h3>
         <p id="vDesc"></p>
+        <ul class="viewer__tools" id="vTools"></ul>
       </div>
     </div>
   </div>
 
-  <script src="works.js?v=3"></script>
-  <script src="script.js?v=3"></script>
+  <script src="config.js?v=4"></script>
+  <script src="works.js?v=4"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
