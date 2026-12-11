@@ -11,6 +11,6 @@
    While these are empty, the site keeps using works.js.
    ========================================================= */
 window.SITE_CONFIG = {
-  supabaseUrl: "",   // e.g. "https://abcdefghijklm.supabase.co"
-  supabaseKey: ""    // the "publishable" key, starts with sb_publishable_
+  supabaseUrl: "https://flrdbnztdltggzmdxirj.supabase.co",   // e.g. "https://abcdefghijklm.supabase.co"
+  supabaseKey: "sb_publishable_AmchyPITZpYiSng3k1Ei7w_ckgI3-B3"    // the "publishable" key, starts with sb_publishable_
 };
